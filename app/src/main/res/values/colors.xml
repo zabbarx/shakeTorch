@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material 3 Baseline Light Color Roles (overridden by Dynamic Colors on Android 12+) -->
+    <color name="md_theme_primary">#5E4AE3</color>
+    <color name="md_theme_onPrimary">#FFFFFF</color>
+    <color name="md_theme_primaryContainer">#E6DEFF</color>
+    <color name="md_theme_onPrimaryContainer">#1B0063</color>
+
+    <color name="md_theme_secondary">#5D5B72</color>
+    <color name="md_theme_onSecondary">#FFFFFF</color>
+    <color name="md_theme_secondaryContainer">#E2E0F9</color>
+    <color name="md_theme_onSecondaryContainer">#1A192C</color>
+
+    <color name="md_theme_tertiary">#7A5368</color>
+    <color name="md_theme_onTertiary">#FFFFFF</color>
+    <color name="md_theme_tertiaryContainer">#FFD8EB</color>
+    <color name="md_theme_onTertiaryContainer">#2F1124</color>
+
+    <color name="md_theme_error">#BA1A1A</color>
+    <color name="md_theme_onError">#FFFFFF</color>
+    <color name="md_theme_errorContainer">#FFDAD6</color>
+    <color name="md_theme_onErrorContainer">#410002</color>
+
+    <color name="md_theme_background">#FCF8FF</color>
+    <color name="md_theme_onBackground">#1C1B20</color>
+    <color name="md_theme_surface">#FCF8FF</color>
+    <color name="md_theme_onSurface">#1C1B20</color>
+    <color name="md_theme_surfaceVariant">#E5E1EC</color>
+    <color name="md_theme_onSurfaceVariant">#47464F</color>
+    <color name="md_theme_outline">#787680</color>
+    <color name="md_theme_outlineVariant">#C9C5D0</color>
+
+    <color name="md_theme_surfaceContainerLowest">#FFFFFF</color>
+    <color name="md_theme_surfaceContainerLow">#F6F2FA</color>
+    <color name="md_theme_surfaceContainer">#F0ECF4</color>
+    <color name="md_theme_surfaceContainerHigh">#EAE7EF</color>
+    <color name="md_theme_surfaceContainerHighest">#E4E1E9</color>
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

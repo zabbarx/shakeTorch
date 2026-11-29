@@ -1,0 +1,6 @@
+{
+  "name": "ShakeTorch",
+  "description": "LSPosed and root-powered zero-lag shake-to-flashlight module with screen-off detection, battery immunity, and force-stop auto-revive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

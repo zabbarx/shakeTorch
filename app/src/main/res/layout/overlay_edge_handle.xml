@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/edgeHandleRoot"
+    android:layout_width="22dp"
+    android:layout_height="84dp"
+    android:background="@drawable/bg_pill"
+    android:backgroundTint="?attr/colorPrimaryContainer"
+    android:clickable="true"
+    android:contentDescription="Smart Bar edge handle"
+    android:elevation="4dp"
+    android:focusable="true">
+
+    <View
+        android:layout_width="4dp"
+        android:layout_height="36dp"
+        android:layout_gravity="center"
+        android:background="@drawable/bg_pill"
+        android:backgroundTint="?attr/colorOnPrimaryContainer" />
+</FrameLayout>

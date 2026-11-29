@@ -1,0 +1,114 @@
+<resources>
+    <string name="app_name">ShakeTorch</string>
+    <string name="xposed_description">Zero-lag system-level Shake-to-Flashlight, 4-Finger Floating Smart Bar, and Voice Changer + Background Audio Mixer module.</string>
+
+    <!-- Navigation -->
+    <string name="nav_monitor">Monitor</string>
+    <string name="nav_calibrate">Calibrate</string>
+    <string name="nav_smart_bar">Smart Bar</string>
+    <string name="nav_voice_mix">Voice Mix</string>
+    <string name="nav_system">System</string>
+
+    <!-- Toolbar & Global Status -->
+    <string name="status_lsposed_active">Working</string>
+    <string name="status_lsposed_checking">Checking</string>
+    <string name="status_lsposed_wrong">Wrong</string>
+    <string name="banner_wrong_reboot_title">Wrong • Reboot Required</string>
+    <string name="banner_wrong_reboot_body">Everything looks configured, but Android needs a device reboot so updated LSPosed system_server hooks take effect.</string>
+    <string name="banner_wrong_setup_title">Wrong • Reboot or LSPosed Needed</string>
+    <string name="banner_wrong_setup_body">LSPosed system hooks are not active yet. Enable ShakeTorch (System Framework + target apps) in LSPosed Manager and Reboot.</string>
+    <string name="btn_reboot_now">Reboot</string>
+    <string name="btn_recheck_status">Recheck</string>
+    <string name="dialog_reboot_title">Reboot Device Now?</string>
+    <string name="dialog_reboot_message">Rebooting activates the latest LSPosed system_server hooks for Shake, Floating Smart Bar, and Dual Voice Mix.</string>
+    <string name="banner_lsposed_title">Enable ShakeTorch in LSPosed</string>
+    <string name="banner_lsposed_body">Select System Framework (android) + target apps (e.g. Free Fire, YouTube) in LSPosed Manager for zero-lag shake, floating windows, and dual audio mixing.</string>
+
+    <!-- Monitor Screen -->
+    <string name="torch_state_on">Flashlight is ON</string>
+    <string name="torch_state_ready">Ready to Shake</string>
+    <string name="torch_state_paused">Detection Paused</string>
+    <string name="torch_action_turn_on">Turn Flashlight ON</string>
+    <string name="torch_action_turn_off">Turn Flashlight OFF</string>
+    <string name="torch_no_hardware">No camera flash detected on this device</string>
+    <string name="system_health_title">System Health</string>
+    <string name="expand_diagnostics">Advanced Diagnostics</string>
+    <string name="collapse_diagnostics">Hide Diagnostics</string>
+    <string name="btn_harden_quick">Harden &amp; Sync</string>
+    <string name="btn_refresh">Refresh</string>
+
+    <!-- Calibrate Screen -->
+    <string name="calibrate_master_title">Shake Detection Engine</string>
+    <string name="calibrate_master_subtitle">Runs inside system_server without foreground notifications</string>
+    <string name="telemetry_title">Live Shake Meter</string>
+    <string name="telemetry_reset_peak">Reset Peak</string>
+    <string name="direction_title">Shake Direction</string>
+    <string name="duration_title">Sustained Shake Hold</string>
+    <string name="duration_chop_mode">0.0s (Chop Count Mode)</string>
+    <string name="chop_count_title">Required Chops</string>
+    <string name="sensitivity_title">Sensitivity Threshold</string>
+    <string name="cooldown_title">Trigger Cooldown</string>
+    <string name="hardware_title">Hardware &amp; Power Rules</string>
+    <string name="opt_screen_off_title">Screen-Off Detection</string>
+    <string name="opt_screen_off_desc">Detect shakes even when display is asleep</string>
+    <string name="opt_wakelock_title">Zero-Lag WakeLock</string>
+    <string name="opt_wakelock_desc">Keep hardware sensor pipe responsive under deep sleep</string>
+    <string name="opt_pocket_guard_title">Pocket Guard</string>
+    <string name="opt_pocket_guard_desc">Check proximity sensor before toggling torch</string>
+    <string name="opt_vibrate_title">Haptic Feedback</string>
+    <string name="opt_vibrate_desc">Short pulse confirmation on torch toggle</string>
+    <string name="auto_off_title">Auto-Off Safety Timer</string>
+
+    <!-- Smart Bar Screen -->
+    <string name="smart_bar_hero_title">4-Finger Floating Smart Bar</string>
+    <string name="smart_bar_hero_desc">Swipe 4 fingers anywhere on screen to list all apps and launch any app as a floating window (never split screen).</string>
+    <string name="btn_open_smart_bar">Open Smart Bar Now</string>
+    <string name="btn_grant_overlay">Grant Overlay Permission</string>
+    <string name="smart_bar_loading_apps">Loading installed apps...</string>
+    <string name="smart_bar_empty_apps">No matching apps found</string>
+
+    <!-- Voice Mix Screen -->
+    <string name="voice_hero_title">Voice Changer &amp; Dual Mixer</string>
+    <string name="voice_hero_desc">Zero screen-share &amp; zero mic conflict: mixes your modified mic voice + background YouTube/video sound inside Selected Apps.</string>
+    <string name="btn_start_voice_mix">Arm Voice + Video Mixer</string>
+    <string name="btn_stop_voice_mix">Disarm Voice + Video Mixer</string>
+    <string name="btn_select_apps">Choose Selected Apps</string>
+    <string name="voice_preview_title">Voice Preview &amp; Self-Test</string>
+    <string name="voice_preview_desc">Record a 4s sample and hear your changed voice + video mix before joining a game or call.</string>
+    <string name="btn_preview_record_play">Record &amp; Hear Preview (4s)</string>
+    <string name="btn_preview_stop">Stop Preview</string>
+
+    <!-- Reset Defaults -->
+    <string name="btn_reset_defaults">Reset to Default Settings</string>
+    <string name="btn_reset_calibration">Reset Calibration Defaults</string>
+    <string name="btn_reset_voice">Reset Voice Defaults</string>
+    <string name="dialog_reset_title">Reset Default Settings?</string>
+    <string name="dialog_reset_message">Restore all shake, Smart Bar, and Voice Changer preferences back to factory defaults?</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_cancel">Cancel</string>
+
+    <!-- System Screen -->
+    <string name="sys_diag_title">Root &amp; Background Protection</string>
+    <string name="sys_diag_lsposed">LSPosed Hook</string>
+    <string name="sys_diag_root">Root Access (su)</string>
+    <string name="sys_diag_battery">Battery &amp; Doze</string>
+    <string name="sys_diag_standby">Freeform &amp; Standby</string>
+    <string name="btn_grant_root_harden">Grant Root &amp; Apply Full Hardening</string>
+    <string name="btn_hardening_running">Applying Root Hardening...</string>
+    <string name="btn_battery_dialog">Open Battery Exemption</string>
+    <string name="auto_revive_title">Force-Stop Auto-Revive</string>
+    <string name="auto_revive_desc">Automatically re-arms ShakeTorch inside system_server after force-stop</string>
+    <string name="console_title">System Console</string>
+    <string name="console_empty">No diagnostic events recorded yet.</string>
+    <string name="lsposed_guide_title">LSPosed Setup Checklist</string>
+    <string name="lsposed_step_1">1. Open LSPosed Manager and enable the ShakeTorch module.</string>
+    <string name="lsposed_step_2">2. Scope System Framework (android) + target game/video apps (e.g. Free Fire &amp; YouTube).</string>
+    <string name="lsposed_step_3">3. Tap Grant Root &amp; Apply Full Hardening above to lock Doze, Freeform windows &amp; Auto-Revive.</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_torch_icon">Flashlight control</string>
+    <string name="cd_clear_logs">Clear console logs</string>
+    <string name="cd_refresh_status">Refresh system diagnostics</string>
+    <string name="cd_expand_toggle">Toggle section details</string>
+    <string name="cd_reset_defaults">Reset default settings</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_monitor"
+        android:icon="@drawable/ic_monitor"
+        android:title="@string/nav_monitor" />
+    <item
+        android:id="@+id/nav_calibrate"
+        android:icon="@drawable/ic_tune"
+        android:title="@string/nav_calibrate" />
+    <item
+        android:id="@+id/nav_smart_bar"
+        android:icon="@drawable/ic_smart_apps"
+        android:title="@string/nav_smart_bar" />
+    <item
+        android:id="@+id/nav_voice_mix"
+        android:icon="@drawable/ic_voice_mic"
+        android:title="@string/nav_voice_mix" />
+    <item
+        android:id="@+id/nav_system"
+        android:icon="@drawable/ic_shield"
+        android:title="@string/nav_system" />
+</menu>
