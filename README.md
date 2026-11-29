@@ -100,3 +100,38 @@ No license has been specified yet.
   <br><br>
   ⭐ If you like this project, consider giving it a Star!
 </p>
+
+
+🤝 Contributing
+
+Contributions are always welcome!
+
+Shake Torch is an open-source project, and everyone is welcome to contribute to its development.
+
+You can help by:
+
+- 🚀 Adding new features.
+- 🐛 Fixing bugs.
+- ⚡ Improving performance.
+- 🎨 Improving the user interface.
+- 💡 Suggesting new ideas.
+- 🔧 Improving existing functionality.
+
+How to Contribute
+
+1. Fork this repository.
+2. Clone your fork.
+3. Make your changes.
+4. Test your changes.
+5. Commit and push your changes.
+6. Open a Pull Request.
+
+Every contribution, big or small, is appreciated!
+
+Let's build Shake Torch together! ❤️
+
+🌍 Open Source
+
+This project is intended to be developed collaboratively by the Android community.
+
+Feel free to explore, modify, improve, and contribute according to the project's license.
